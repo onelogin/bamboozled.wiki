@@ -1,1 +1,1 @@
-Welcome to the bamboozled wiki!
+Welcome to the bamboozled wiki! By: MOHAMMED ISRAIL
